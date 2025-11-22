@@ -1,0 +1,37 @@
+name: skillswap_app
+description: "A SkillSwap Flutter app with Firebase integeration"
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.1 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  firebase_core: ^2.31.0
+  firebase_auth: ^4.17.3
+  cloud_firestore: ^4.15.8
+  firebase_storage: ^11.6.9
+  image_picker: ^1.1.0
+  google_sign_in: ^6.2.1
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+
+flutter:
+  uses-material-design: true
+
+  
+assets:
+  flutter:
+    - assets/logo.jpg
+    - assets/1.jpg
+    - assets/flutter.png
+    - assets/web.png
+    - assets/english.png
